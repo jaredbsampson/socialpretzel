@@ -1,0 +1,6 @@
+<svg width="400" height="225" viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="225" fill="#f5f5f5"/>
+  <rect x="50" y="50" width="300" height="125" fill="#F07C27" rx="10"/>
+  <text x="200" y="110" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle">Streets and Beats</text>
+  <text x="200" y="135" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Music Collaboration</text>
+</svg>
